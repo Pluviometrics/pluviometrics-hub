@@ -266,6 +266,58 @@ html[data-theme="dark"] .theme-toggle {
   color: var(--accent-strong);
 }
 
+/* Text pages (greenbeam/privacy). Scoped to .policy and the compact header; the
+   home page uses neither. Inline styles are blocked by the pages' CSP, so they live here. */
+.site-header--compact h1 {
+  font-size: 3rem;
+}
+
+.policy {
+  max-width: 760px;
+  padding-top: var(--space-8);
+  color: var(--text-primary);
+}
+
+.policy h2 {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.policy h3 {
+  margin: var(--space-8) 0 0;
+  font-size: 1.18rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.policy p,
+.policy ul {
+  margin: var(--space-3) 0 0;
+  color: var(--text-secondary);
+}
+
+.policy li + li {
+  margin-top: var(--space-2);
+}
+
+.policy__effective {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.policy a {
+  color: var(--accent);
+}
+
+.policy a:hover,
+.policy a:focus-visible {
+  color: var(--accent-strong);
+}
+
 @media (max-width: 900px) {
   .site-header__brand {
     grid-template-columns: 1fr;
@@ -297,7 +349,8 @@ html[data-theme="dark"] .theme-toggle {
     width: min(100%, 320px);
   }
 
-  .site-header h1 {
+  .site-header h1,
+  .site-header--compact h1 {
     font-size: 2.8rem;
   }
 

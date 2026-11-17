@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+  >
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Privacy policy for GREENBEAM, the PDF markup app for Windows published by Pluviometrics.">
+  <title>GREENBEAM Privacy Policy | Pluviometrics</title>
+  <script>
+    try {
+      if (localStorage.getItem('pluviometricsTheme') === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (error) {}
+  </script>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header site-header--compact" aria-labelledby="page-title">
+      <div class="site-header__brand">
+        <a href="../../">
+          <img
+            class="site-header__logo"
+            src="../../Assets/Logos/Logo_Pluviometrics.png"
+            alt="Pluviometrics"
+            width="520"
+            height="160"
+          >
+        </a>
+        <div class="site-header__text">
+          <h1 id="page-title">GREENBEAM</h1>
+          <p>Privacy policy</p>
+        </div>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <span class="theme-toggle__icon" aria-hidden="true">&#9790;</span>
+        <span class="theme-toggle__text">Dark</span>
+      </button>
+    </header>
+
+    <article class="policy">
+      <h2>GREENBEAM Privacy Policy</h2>
+      <p class="policy__effective">Effective: 18 November 2026</p>
+
+      <p>GREENBEAM is a PDF markup app for Windows published by Pluviometrics.</p>
+
+      <h3>What GREENBEAM collects</h3>
+      <p>Nothing. GREENBEAM does not collect, send or share any personal information.</p>
+      <ul>
+        <li>GREENBEAM does not use the internet. It has no accounts, no sign-in, no analytics, no
+          advertising and no crash reporting service.</li>
+        <li>Your PDFs are opened from, and saved to, the places you choose on your own computer or
+          network. GREENBEAM does not copy them anywhere else.</li>
+      </ul>
+
+      <h3>What GREENBEAM keeps on your computer</h3>
+      <p>GREENBEAM keeps these in your Windows user profile so the app works the way you left it.
+        They stay on your computer.</p>
+      <ul>
+        <li>Settings: the author name written on your markups (your Windows sign-in name until you
+          change it), your list of recently opened files, window size and layout, and your theme
+          choices.</li>
+        <li>Stamps you create.</li>
+        <li>A crash log, written only if the app hits an error. It holds technical details of the
+          error. It is not sent to anyone.</li>
+      </ul>
+      <p>Uninstalling GREENBEAM removes your settings, the stamps you created and the crash log.
+        PDFs you saved are not touched. To keep a stamp, export it first (Stamps panel,
+        right-click, Export PDF).</p>
+
+      <h3>What goes into the PDFs you save</h3>
+      <p>Markups you add are saved inside the PDF with the author name, the date and time, and any
+        comments you type. Anyone you give the PDF to can see them.</p>
+
+      <h3>The Microsoft Store</h3>
+      <p>If you get GREENBEAM from the Microsoft Store, Microsoft handles the download, updates and
+        any purchase, and may collect information under its own privacy statement. Pluviometrics
+        does not receive your personal details from Microsoft.</p>
+
+      <h3>Children</h3>
+      <p>GREENBEAM is a general productivity tool. It does not collect information from anyone,
+        including children.</p>
+
+      <h3>Changes</h3>
+      <p>If a later version of GREENBEAM changes any of this, this page will be updated before
+        that version is released, and the date above will change.</p>
+
+      <h3>Contact</h3>
+      <p>
+        Pluviometrics<br>
+        <a href="mailto:mark@pluviometrics.com.au">mark@pluviometrics.com.au</a><br>
+        <a href="https://pluviometrics.com.au">https://pluviometrics.com.au</a>
+      </p>
+    </article>
+  </main>
+  <script>
+    (function () {
+      var storageKey = 'pluviometricsTheme';
+      var toggle = document.getElementById('theme-toggle');
+      var icon = toggle ? toggle.querySelector('.theme-toggle__icon') : null;
+      var label = toggle ? toggle.querySelector('.theme-toggle__text') : null;
+
+      function applyTheme(theme) {
+        var isDark = theme === 'dark';
+        if (isDark) {
+          document.documentElement.dataset.theme = 'dark';
+        } else {
+          delete document.documentElement.dataset.theme;
+        }
+        if (icon) icon.textContent = isDark ? '☀' : '☾';
+        if (label) label.textContent = isDark ? 'Light' : 'Dark';
+        if (toggle) toggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+      }
+
+      applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          var nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          applyTheme(nextTheme);
+          try {
+            localStorage.setItem(storageKey, nextTheme);
+          } catch (error) {}
+        });
+      }
+    }());
+  </script>
+</body>
+</html>
