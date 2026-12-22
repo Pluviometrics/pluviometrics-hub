@@ -45,67 +45,58 @@
 
     <article class="policy">
       <h2>GREENBEAM Privacy Policy</h2>
-      <p class="policy__effective">Effective: 17 December 2026</p>
-
+      <p class="policy__effective">Effective: 22 December 2026</p>
       <p>GREENBEAM is a PDF markup app for Windows published by Pluviometrics.</p>
 
       <h3>What GREENBEAM collects</h3>
-      <p>Nothing. GREENBEAM does not collect, send or share any personal information.</p>
+      <p>Unless you use Studio Sessions (next section), nothing. GREENBEAM does not collect, send or share any personal information.</p>
       <ul>
-        <li>GREENBEAM contacts the Microsoft Store to check for updates of itself, and to download
-          and install them. It does this when it starts, and an update must be installed before
-          GREENBEAM can be used. Nothing else in GREENBEAM uses the internet.</li>
-        <li>It has no accounts, no sign-in, no analytics, no advertising and no crash reporting
-          service. If you click a web link inside a PDF, GREENBEAM asks first and then hands the
-          address to your web browser; what that website collects is up to the website.</li>
-        <li>Your PDFs are opened from, and saved to, the places you choose on your own computer or
-          network. GREENBEAM does not copy them anywhere else.</li>
-        <li>Spell check uses the spell checker built into Windows, on your PC. Words you tell it
-          to ignore are remembered only until GREENBEAM closes; GREENBEAM does not add words to
-          your Windows dictionary.</li>
+        <li>GREENBEAM contacts the Microsoft Store to check for updates of itself, and to download and install them. It does this when it starts, and an update must be installed before GREENBEAM can be used.</li>
+        <li>Studio Sessions is the only other use of the internet, and only if you choose to use it.</li>
+        <li>It has no analytics, no advertising and no crash reporting service. If you click a web link inside a PDF, GREENBEAM asks first and then hands the address to your web browser; what that website collects is up to the website.</li>
+        <li>Your PDFs are opened from, and saved to, the places you choose on your own computer or network. GREENBEAM copies a PDF anywhere else only when you add it to a Studio Session.</li>
+        <li>Spell check uses the spell checker built into Windows, on your PC. Words you tell it to ignore are remembered only until GREENBEAM closes; GREENBEAM does not add words to your Windows dictionary.</li>
       </ul>
+
+      <h3>Studio Sessions</h3>
+      <p>Studio Sessions lets you work on the same PDFs with other people, live. It is optional. Nothing in this section happens unless you sign in to Studio and start or join a Session. GREENBEAM's Sessions server runs on Cloudflare, at sessions.pluviometrics.com.au, and is run by Pluviometrics.</p>
+      <p><strong>What is sent to the server and stored there while a Session runs</strong></p>
+      <ul>
+        <li>Your email address, and the display name you use in the Session. You sign in with a link sent to your email address; there is no password.</li>
+        <li>The PDFs you add to the Session, and the PDFs the other people add.</li>
+        <li>Every markup anyone draws, changes or deletes in the Session, with its author's email address and the time.</li>
+        <li>Chat messages and replies, and the Session's Record: who joined, left, added or removed a document, and what was said and done, with times.</li>
+        <li>Which page and document you are looking at, so other people can follow you, and when you were last in the Session.</li>
+        <li>The people invited to the Session (their email addresses), the permissions each person has, and who is blocked.</li>
+      </ul>
+      <p><strong>Who can see it.</strong> Everyone in the Session can see all of the above for that Session: the PDFs, markups, chat, Record, the names and email addresses of the other people, and where they are in the PDFs. People outside the Session cannot. Pluviometrics runs the server and can technically read what is stored on it while a Session runs; it does not use it for anything else.</p>
+      <p><strong>Emails.</strong> The sign-in link and invitations are sent through Resend (resend.com), an email service. Resend receives the recipient's email address and the message. The sign-in link works once and expires after 15 minutes.</p>
+      <p><strong>What is kept on your computer.</strong> After you sign in, a sign-in token is kept in GREENBEAM's data folder on your computer so you stay signed in. A Session you have open keeps its PDFs, markups and any changes waiting to be sent in GREENBEAM's data folder too; saving a Session writes a <code>.gbsession</code> file to the place you choose. You decide who you give that file to.</p>
+      <p><strong>How long the server keeps it.</strong> When the last people have saved the Session and left, the server deletes the Session's PDFs, markups, chat and Record 24 hours later. If a Session ends because everyone's connection dropped and nobody saved, it is kept for 72 hours, and then deleted; anyone who comes back before then cancels the deletion. Finishing a Session keeps it for 24 hours, then deletes it. Sign-in links, and the record that a computer asked to sign in, are removed after they are used or expire. Copies you or other people saved as <code>.gbsession</code> files, or as PDFs, are on those people's computers and are not deleted by the server.</p>
+      <p><strong>Who else handles it.</strong> Cloudflare runs the server and holds what it stores, and receives the connection from each computer to it (including its internet address) as any web host does; this is under Cloudflare's own privacy policy. Resend handles the emails as above. Pluviometrics does not sell this information, does not use it for advertising, and does not share it with anyone else.</p>
 
       <h3>What GREENBEAM keeps on your computer</h3>
-      <p>GREENBEAM keeps these in your Windows user profile so the app works the way you left it.
-        They stay on your computer.</p>
+      <p>GREENBEAM keeps these in your Windows user profile so the app works the way you left it. They stay on your computer.</p>
       <ul>
-        <li>Settings: the author name written on your markups (your Windows sign-in name until you
-          change it), your list of recently opened files, window size, toolbar layouts and
-          profiles, markup and tool defaults, list columns, file size presets and your theme
-          choices.</li>
+        <li>Settings: the author name written on your markups (your Windows sign-in name until you change it), your list of recently opened files, window size, toolbar layouts and profiles, markup and tool defaults, list columns, file size presets and your theme choices.</li>
         <li>Stamps you create.</li>
-        <li>A crash log, written only if the app hits an error. It holds technical details of the
-          error. It is not sent to anyone.</li>
-        <li>Autosaved copies of documents you have changed but not yet saved, so they can be
-          recovered if GREENBEAM closes unexpectedly. A copy is deleted when you save, discard
-          or close the document, and when GREENBEAM closes normally. PDFs that need a password to
-          open are never autosaved.</li>
+        <li>A crash log, written only if the app hits an error. It holds technical details of the error. It is not sent to anyone.</li>
+        <li>Autosaved copies of documents you have changed but not yet saved, so they can be recovered if GREENBEAM closes unexpectedly. A copy is deleted when you save, discard or close the document, and when GREENBEAM closes normally. PDFs that need a password to open are never autosaved.</li>
       </ul>
-      <p>Uninstalling GREENBEAM removes your settings, the stamps you created, the crash log and
-        any autosaved copies. PDFs you saved are not touched. To keep a stamp, export it first (Stamps panel,
-        right-click, Export PDF).</p>
+      <p>Uninstalling GREENBEAM removes your settings, the stamps you created, the crash log, the Studio sign-in token and any autosaved copies. PDFs you saved are not touched. To keep a stamp, export it first (Stamps panel, right-click, Export PDF).</p>
 
       <h3>What goes into the PDFs you save</h3>
-      <p>Markups you add are saved inside the PDF with the author name, the date and time, and any
-        comments you type. Anyone you give the PDF to can see them.</p>
-      <p>If you calibrate a page or measure, the page's scale and each measurement's value are
-        saved in the PDF too. Replies, statuses and locks you set on markups are saved with the
-        markups. Markups you export as FDF or XFDF, and summaries you save as CSV or PDF, go only
-        to the files and folders you choose.</p>
+      <p>Markups you add are saved inside the PDF with the author name, the date and time, and any comments you type. Anyone you give the PDF to can see them.</p>
+      <p>If you calibrate a page or measure, the page's scale and each measurement's value are saved in the PDF too. Replies, statuses and locks you set on markups are saved with the markups. Markups you export as FDF or XFDF, and summaries you save as CSV or PDF, go only to the files and folders you choose.</p>
 
       <h3>The Microsoft Store</h3>
-      <p>If you get GREENBEAM from the Microsoft Store, Microsoft handles the download, updates and
-        any purchase, and may collect information under its own privacy statement. The update check
-        is made through the Microsoft Store service in Windows, under the same statement.
-        Pluviometrics does not receive your personal details from Microsoft.</p>
+      <p>If you get GREENBEAM from the Microsoft Store, Microsoft handles the download, updates and any purchase, and may collect information under its own privacy statement. The update check is made through the Microsoft Store service in Windows, under the same statement. Pluviometrics does not receive your personal details from Microsoft.</p>
 
       <h3>Children</h3>
-      <p>GREENBEAM is a general productivity tool. It does not collect information from anyone,
-        including children.</p>
+      <p>GREENBEAM is a general productivity tool and is not made for children. It collects nothing from anyone unless they use Studio Sessions, which is for people who can agree to share their email address and work with others.</p>
 
       <h3>Changes</h3>
-      <p>If a later version of GREENBEAM changes any of this, this page will be updated before
-        that version is released, and the date above will change.</p>
+      <p>If a later version of GREENBEAM changes any of this, this page will be updated before that version is released, and the date above will change.</p>
 
       <h3>Contact</h3>
       <p>
